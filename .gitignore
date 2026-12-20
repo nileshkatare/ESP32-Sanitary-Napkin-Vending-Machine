@@ -1,0 +1,24 @@
+
+# Arduino build files
+build/
+*.elf
+*.hex
+*.eep
+*.bin
+*.map
+
+# ESP32 build artifacts
+*.o
+*.d
+
+# PlatformIO
+.pio/
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.idea/
